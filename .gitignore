@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Raw data
+data/raw/*.csv
+
+# Generated curated data
+data/curated/**
+
+# Power BI generated/exported data
+dashboard/output/*.csv
+
+# Generated output
+output/**
+
+# Spark / Hadoop
+*.log
+checkpoint/
+checkpoints/
+.sparkStaging/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
